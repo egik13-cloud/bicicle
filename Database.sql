@@ -141,30 +141,7 @@ CREATE TABLE OrderItems (
 );
 
 -- ============================================================
--- 3. Индексы для ускорения фильтрации, сортировки, поиска
--- ============================================================
-CREATE INDEX IX_Products_CategoryID ON Products(CategoryID);
-CREATE INDEX IX_Products_SupplierID  ON Products(SupplierID);
-CREATE INDEX IX_Products_ProductName ON Products(ProductName);
-CREATE INDEX IX_Products_UnitPrice    ON Products(UnitPrice);
-CREATE INDEX IX_Products_UnitsInStock ON Products(UnitsInStock);
-
-CREATE INDEX IX_Orders_CustomerID    ON Orders(CustomerID);
-CREATE INDEX IX_Orders_EmployeeID    ON Orders(EmployeeID);
-CREATE INDEX IX_Orders_OrderDate     ON Orders(OrderDate);
-CREATE INDEX IX_Orders_ShipperID     ON Orders(ShipperID);
-
-CREATE INDEX IX_OrderItems_OrderID   ON OrderItems(OrderID);
-CREATE INDEX IX_OrderItems_ProductID ON OrderItems(ProductID);
-
-CREATE INDEX IX_Customers_Email      ON Customers(Email);
-CREATE INDEX IX_Customers_LastName   ON Customers(LastName);
-CREATE INDEX IX_Employees_LastName   ON Employees(LastName);
-CREATE INDEX IX_Users_Login          ON Users(Login);
-GO
-
--- ============================================================
--- 4. Заполнение справочных и тестовых данных
+-- 3. Заполнение справочных и тестовых данных
 -- ============================================================
 
 -- Роли (1-Гость, 2-Клиент, 3-Менеджер, 4-Администратор)
